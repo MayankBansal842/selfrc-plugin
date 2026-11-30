@@ -1,0 +1,1 @@
+import{n as e,t}from"./dist-B5fBsDTq.js";var n=t.isNativePlatform(),r=t.getPlatform(),i=e(`SelfrcNative`),a=`selfrc.biometric`,o=()=>localStorage.getItem(a)===`1`,s=e=>localStorage.setItem(a,e?`1`:`0`);export{s as a,r as i,o as n,n as r,i as t};
