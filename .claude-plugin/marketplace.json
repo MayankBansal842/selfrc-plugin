@@ -1,0 +1,16 @@
+{
+  "name": "selfrc",
+  "owner": {
+    "name": "MayankBansal842"
+  },
+  "metadata": {
+    "description": "Use your computer’s Claude Code sessions from your phone, end to end encrypted"
+  },
+  "plugins": [
+    {
+      "name": "selfrc",
+      "source": "./selfrc",
+      "description": "Follow, answer and approve your Claude Code sessions from your phone. Run /selfrc:setup after installing."
+    }
+  ]
+}

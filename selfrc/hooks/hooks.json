@@ -1,0 +1,26 @@
+{
+  "description": "claude-selfrc: report session state, relay permission prompts, deliver messages sent from the app",
+  "hooks": {
+    "SessionStart": [
+      { "hooks": [
+        { "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/selfrc.mjs\" event", "timeout": 5 },
+        { "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/selfrc.mjs\" wait", "asyncRewake": true, "timeout": 604800 }
+      ] }
+    ],
+    "UserPromptSubmit": [
+      { "hooks": [ { "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/selfrc.mjs\" event", "timeout": 5 } ] }
+    ],
+    "Stop": [
+      { "hooks": [
+        { "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/selfrc.mjs\" event", "timeout": 5 },
+        { "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/selfrc.mjs\" wait", "asyncRewake": true, "timeout": 604800 }
+      ] }
+    ],
+    "SessionEnd": [
+      { "hooks": [ { "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/selfrc.mjs\" event", "timeout": 5 } ] }
+    ],
+    "PermissionRequest": [
+      { "hooks": [ { "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/selfrc.mjs\" permission", "timeout": 3600 } ] }
+    ]
+  }
+}

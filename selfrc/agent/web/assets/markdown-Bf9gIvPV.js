@@ -1,0 +1,1 @@
+export{t as copyText}from"./markdown-UKMevVR4.js";

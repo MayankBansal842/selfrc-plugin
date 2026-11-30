@@ -1,0 +1,23 @@
+selfrc for Claude Code
+Copyright (c) 2026 Mayank Bansal. All rights reserved.
+
+This software (the "Plugin") is proprietary. It is not open source.
+
+You may install the Plugin and use it, free of charge, to connect your own computers to the selfrc service
+and to control your own Claude Code sessions with it. You may let the Plugin update itself.
+
+You may not, except where applicable law expressly allows it despite this restriction:
+  - copy, modify, merge, publish, distribute, sublicense or sell the Plugin or any part of it;
+  - reverse engineer, decompile or disassemble it, or attempt to derive its source code;
+  - remove or alter this notice or any copyright notice in the Plugin;
+  - use it to build a competing product or service.
+
+The Plugin contains third-party software, listed with its own licenses in agent/THIRD_PARTY_NOTICES.txt.
+Those components remain under their licenses, and nothing here limits your rights under them.
+
+Use of the selfrc service is also subject to its terms of service and privacy policy.
+
+THE PLUGIN IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE PLUGIN OR THE USE OR OTHER DEALINGS IN THE PLUGIN.
