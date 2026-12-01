@@ -4,7 +4,7 @@
     "SessionStart": [
       { "hooks": [
         { "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/selfrc.mjs\" event", "timeout": 5 },
-        { "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/selfrc.mjs\" wait", "asyncRewake": true, "timeout": 604800 }
+        { "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/selfrc.mjs\" wait", "asyncRewake": true, "rewakeSummary": "Message from your phone (selfrc)", "rewakeMessage": "Remote control (claude-selfrc):", "timeout": 604800 }
       ] }
     ],
     "UserPromptSubmit": [
@@ -13,7 +13,7 @@
     "Stop": [
       { "hooks": [
         { "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/selfrc.mjs\" event", "timeout": 5 },
-        { "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/selfrc.mjs\" wait", "asyncRewake": true, "timeout": 604800 }
+        { "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/selfrc.mjs\" wait", "asyncRewake": true, "rewakeSummary": "Message from your phone (selfrc)", "rewakeMessage": "Remote control (claude-selfrc):", "timeout": 604800 }
       ] }
     ],
     "SessionEnd": [
