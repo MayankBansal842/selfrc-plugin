@@ -1,6 +1,6 @@
 {
   "name": "selfrc",
-  "version": "0.1.11",
+  "version": "0.1.14",
   "description": "Use this computer's Claude Code sessions from your phone: follow them live, reply, and approve changes, end to end encrypted. Run /selfrc:setup after installing.",
   "author": {
     "name": "MayankBansal842"
