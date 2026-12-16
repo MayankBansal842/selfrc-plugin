@@ -11,6 +11,6 @@ In Claude Code:
 
 Then start a new session and run `/selfrc:setup`.
 
-Release 0.1.17+de2edc81291f. Needs Node.js 22 or newer.
+Release 0.1.18+9835196e2375. Needs Node.js 22 or newer.
 
 Proprietary software (c) 2026 Mayank Bansal, all rights reserved: see `selfrc/LICENSE`.
